@@ -2,8 +2,9 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 import re
 import math
+import os
 
-TOKEN = "8636468561:AAF5cA0LT8s-GJ4HvBgRBCJfx0rFAAkGMC0"
+TOKEN = os.getenv("8636468561:AAF5cA0LT8s-GJ4HvBgRBCJfx0rFAAkGMC0")
 
 # Password strength + crack time
 def analyze_password(password):
